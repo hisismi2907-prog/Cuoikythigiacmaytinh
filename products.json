@@ -1,0 +1,53 @@
+{
+  "products": [
+    {
+      "class_name": "bottle",
+      "name": "Chai nuoc",
+      "price": 15000,
+      "color": [0, 255, 0],
+      "description": "Chai nước uống"
+    },
+    {
+      "class_name": "apple",
+      "name": "Tao",
+      "price": 12000,
+      "color": [0, 165, 255],
+      "description": "Táo tươi"
+    },
+    {
+      "class_name": "banana",
+      "name": "Chuoi",
+      "price": 10000,
+      "color": [0, 255, 255],
+      "description": "Chuối vàng"
+    },
+    {
+      "class_name": "orange",
+      "name": "Cam",
+      "price": 13000,
+      "color": [0, 140, 255],
+      "description": "Cam tươi"
+    },
+    {
+      "class_name": "cup",
+      "name": "Cốc",
+      "price": 20000,
+      "color": [255, 0, 0],
+      "description": "Cốc uống nước"
+    },
+    {
+      "class_name": "milk",
+      "name": "Sữa",
+      "price": 25000,
+      "color": [200, 200, 255],
+      "description": "Hộp sữa tươi"
+    },
+    {
+      "class_name": "bread",
+      "name": "Banh mi",
+      "price": 18000,
+      "color": [100, 149, 237],
+      "description": "Bánh mì thơm"
+    }
+  ]
+}
